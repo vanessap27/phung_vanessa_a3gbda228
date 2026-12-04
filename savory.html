@@ -11,14 +11,14 @@
 
     <style>
       body {
-        font-family: "montserrat", sans-serif;
+        font-family: "montserrat", sans-serif; 
+        margin: 0 auto;
         font-weight: 500;
-        font-style: normal;
-        text-align: center;
-        align-items: center;
         background-image: url("savory.png");
-        width: 1400px;
         background-repeat: no-repeat;
+        background-color: #FEFAE1;
+        background-position: center;
+        text-align: center;
       }
 
       p {
@@ -28,7 +28,7 @@
         text-align: left;
         line-height: 2;
         margin-left: 15px;
-        margin-top: 0px;
+        margin-top: 20px;
         width: 300px;
       }
 
@@ -36,8 +36,6 @@
         font-family: "dynalight";
         font-size: 80px;
         color: #41232F;
-        margin-right: 380px;
-        margin-top: 175px;
       }
       nav {
         position: sticky;
@@ -98,28 +96,23 @@
         width: 300px;
         margin-top: 40px;
       }
-
       .container {
         display: grid;
         grid-template-columns: 33.33% 33.33% 33.33%;
         gap: 20px;
         max-width: 1200px;
-        margin: 0 auto;
+        margin: -30 auto -100 auto;
         align-content: center;
-        padding: 10px 0px 150px 0px;
-        margin-bottom: -170px;
-
+        padding: 0px 0px 150px 0px;
+        
       }
 
       .grid-item {
-        display: flex;
-        align-items: flex-start;
+        align-items: center
       }
 
       .food-photo {
         margin-top: -150px;
-        position: relative;
-
 
       }
 
@@ -143,6 +136,9 @@
         text-align: center;
         width: 100%;
       }
+      .place {
+        margin-right: 400px;
+      }
     </style>
   </head>
   <body>
@@ -156,7 +152,7 @@
       </ul>
     </nav>
 
-    <h1>
+    <h1 class="place">
      Bank Bao
     </h1>
     <div class="container">
@@ -170,8 +166,6 @@
         </h2>
       </div>
 
-
-
       <div class="grid-item">
         <p>Known for Asian street food and freshly made fluffy bao buns nothing on the menu will disappoint. Portions are a little small but is great for a snack or casual lunch with friends.
         </p>
@@ -181,7 +175,7 @@
 
       </div>
     </div>
-    <h1>
+    <h1 class="place">
       Soup Sureal
     </h1>
 
