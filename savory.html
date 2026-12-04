@@ -11,14 +11,21 @@
 
     <style>
       body {
-        font-family: "montserrat", sans-serif; 
-        margin: 0 auto;
+        font-family: "montserrat", sans-serif;
         font-weight: 500;
-        background-image: url("savory.png");
-        background-repeat: no-repeat;
-        background-color: #FEFAE1;
-        background-position: center;
+        font-style: normal;
         text-align: center;
+        align-items: center;
+        background-image: url("Sweet.png");
+        width: 1400px;
+        background-repeat: no-repeat;
+      }
+
+      html {
+        margin: 0 auto;
+        width: 1400px;
+        height: auto;
+        background-color: #FEFAE1;
       }
 
       p {
@@ -27,8 +34,8 @@
         color: #41232F;
         text-align: left;
         line-height: 2;
-        margin-left: 15px;
-        margin-top: 20px;
+        margin-left: 25px;
+        margin-top: 3px;
         width: 300px;
       }
 
@@ -36,8 +43,10 @@
         font-family: "dynalight";
         font-size: 80px;
         color: #41232F;
-      
+        margin-right: 380px;
+        margin-top: 110px;
       }
+
       nav {
         position: sticky;
         top: 0;
@@ -74,38 +83,41 @@
 
 
       footer {
-       padding: 10px;
-        background-color: 41232F;
+        background-color: #41232F;
         text-align: center;
         width: 100%;
-        height: 300px;
+        margin: 0 auto;
+        padding-top: 10px;
+        padding-bottom: 10px;
 
       }
+
 
       img {
         max-width: 1400px;
         height: auto;
         padding: 5px;
-
+        margin: 0 auto;
       }
 
       h2 {
         font-family: "prata";
-        margin-left: 70px;
+        margin-left: 90px;
         text-align: left;
         font-weight: 100;
         width: 300px;
-        margin-top: 40px;
+        margin-top: 50px;
       }
+
       .container {
         display: grid;
         grid-template-columns: 33.33% 33.33% 33.33%;
         gap: 20px;
         max-width: 1200px;
-        margin: 0 auto 100 auto;
+        margin: 0 auto -100 auto;
         align-content: center;
-        padding: -100px 0px 0px 0px;
-        
+        padding: 10px 0px 150px 0px;
+
       }
 
       .grid-item {
@@ -117,14 +129,15 @@
 
       }
 
-
       .footer-p {
         color: #FEFAE1;
         text-align: center;
         width: 100%;
         margin-left: 0px;
         margin-top: 10px;
+
       }
+
       .footer-h {
         margin-top: 50px;
         margin-bottom: -10px;
@@ -132,13 +145,11 @@
         text-align: center;
         width: 100%;
       }
+
       .more {
         font-size: 100px;
         text-align: center;
         width: 100%;
-      }
-      .place {
-        margin-right: 400px;
       }
     </style>
   </head>
@@ -148,21 +159,20 @@
       <ul>
         <li><a href="index.html">Home</a></li>
         <li><a href="about.html">About</a></li>
-        <li><a href="sweet.html">Sweet</a></li>
-        <li><a  class="active" href="savory.html">Savory</a></li>
+        <li><a class="active" href="sweet.html">Sweet</a></li>
+        <li><a href="savory.html">Savory</a></li>
       </ul>
     </nav>
 
-    <h1 class="place">
-     Bank Bao
-    </h1>
+    <h1>
+      Bank Bao </h1>
     <div class="container">
       <div class="grid-item">
         <h2>
           Rating: ★★★★⯪ <br>
           Price: $ <br>
           Fav Dishes: Richie Duck <br>
-          Location: 375 Spadina Ave., Toronto <br>
+          Location: 375 Spadina Ave., Toronto
 
         </h2>
       </div>
@@ -172,11 +182,11 @@
         </p>
       </div>
       <div class="grid-item">
-        <img class="food-photo" src="Bao_photo.png" alt="a duck bao bun and chicken bao bun sittng on a table">
+        <img class="food-photo" src="Bao_photo.png" alt="two bao buns sitting on a table">
 
       </div>
     </div>
-    <h1 class="place">
+    <h1>
       Soup Sureal
     </h1>
 
@@ -185,9 +195,9 @@
       <div class="grid-item">
         <h2>
           Rating: ★★★★⯪ <br>
-          Price: $ <br>
-          Fav Dishes: Gouda, Beer, Onion<br>
-          Location: 198 Wellington Street, Stratford ON <br>
+          Price: $<br>
+          Fav Dishes: Gouda Beer and Onion <br>
+          Location: 98 Wellington Street, Stratford ON <br>
 
         </h2>
       </div>
@@ -195,7 +205,7 @@
         <p>One of the few places you can get an affordable, filling meal in Stratford. I recommend soups with cream or a rich broth paired with a sourdough slice</p>
       </div>
       <div class="grid-item">
-        <img class="food-photo" src="soup_photo.png" alt="Amaretto Cherry Soup">
+        <img class="food-photo" src="soup_photo.png" alt="top down close up shot of a bowl of soup">
 
       </div>
 
@@ -204,16 +214,20 @@
       More coming soon . . .
     </h1>
     <div>
-        <footer>
-      <h1 class="footer-h">
-        Vanessa Phung
-      </h1>
-      <p class="footer-p">Let's Connect!</p>
-        <img src="insta.png" alt="instagram logo">
-        <img src="linkedin.png" alt="Linkedin logo">
-        <img src="mail.png" alt="mail icon">
-        
-    </footer>
+      <footer>
+        <h1 class="footer-h">
+          Vanessa Phung
+        </h1>
+        <p class="footer-p">Let's Connect!</p>
+        <a href="https://www.instagram.com/v_nessa.28/" target="_blank"> <img src="insta.png" alt="instagram logo">
+        </a>
+        <a href="https://www.linkedin.com/in/vanessa-phung-622159291/" target="_blank"><img src="linkedin.png" alt="Linkedin logo">
+        </a>
+        <a href="mailto:vanessaphung07@gmail.com" target="_blank">
+          <img src="mail.png" alt="mail icon">
+        </a>
+
+      </footer>
 
     </div>
 
