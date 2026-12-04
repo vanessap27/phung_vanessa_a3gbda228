@@ -74,12 +74,13 @@
         max-width: 1400px;
         height: auto;
         margin-right: 20px;
-        text-align: center;
+        margin-bottom: 80px;
+
       }
 
       h2 {
         font-family: "prata";
-        font-size: 80px;
+        font-size: 56px;
         color: #41232F;
       }
 
@@ -87,12 +88,24 @@
         display: grid;
         grid-template-columns: 50% 50%;
         gap: 2%;
-        margin: 2%;
-        text-align: center;
+        max-width: 1200px;
+        margin: 0 auto;
+        margin-bottom: 100px;
       }
 
       .grid-item {
-        padding-bottom: 10px;
+        align-items: center;
+      
+      }
+
+      .button {
+        text-decoration: none;
+        font-size: 24px;
+        color: #FEFAE1;
+        background-color: #41232F;
+        padding: 10px 20px;
+        border-radius: 30px;
+          
       }
 
       .footer-p {
@@ -108,18 +121,6 @@
         text-align: center;
         width: 100%;
 
-      }
-
-      .button {
-        background-color: #8D2F51;
-        border-radius: 30px;
-        padding: 10px;
-        width: 15%;
-        margin-left: 300px;
-        color: #FEFAE1;
-        text-decoration: none;
-        font-size: 24px;
-        margin-bottom: 100px;
       }
     </style>
   </head>
@@ -137,21 +138,17 @@
     <img src="hero.png" alt="title Vanessa's Favorites 2026, background of open envelope with paper sticking out">
     <img src="divider.png" alt="thin divder with repeated text">
     <h2>Food Reviews</h2>
-    <div class="container">
-      <div class="grid-item">
-        <img src="sweetcard.png" alt="polaroid card with image of parfaits and desserts on a table">
-      </div>
-      <div class="grid-item">
-        <img src="savorycard.png" alt="polaroid card with image of bao buns on a table">
-      </div>
-        <a class="button" href="sweet.html">
-        sweet
-      </a>
-      <a class="button" href="savory.html">
-        savory
-      </a>
       
-    </div>
+      <div class="container">
+         <div class="grid-item"> 
+           <img src="sweetcard.png" alt="banh mi">
+        <a class="button" href="sweet.html">sweet</a>
+      </div>
+      <div class="grid-item">
+        <img src="savorycard.png" alt="banh mi">
+        <a class="button" href="savory.html">savory</a>
+      </div>
+      </div>
     <footer>
       <h1 class="footer-h">
         Vanessa Phung
