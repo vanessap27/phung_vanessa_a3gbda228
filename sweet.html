@@ -52,6 +52,7 @@
         top: 0;
         background-color: #FEFAE1;
         padding: 8px;
+        z-index: 7;
       }
       nav ul {
         font-family: "montserrat";
@@ -98,10 +99,7 @@
         padding: 4px;
         margin: 0 auto;
       }
-      food-photo:hover {
-        rotate: 5deg;
-      }
-
+     
       h2 {
         font-family: "prata";
         margin-left: 70px;
@@ -126,9 +124,15 @@
         align-items: center;
       }
       .food-photo {
-        margin-top: -150px;        
-
+        margin-top: -150px; 
+        z-index: 1;
       }
+      
+       .food-photo:hover {
+        animation: shake 0.5s;
+        transform: scale(1.05) rotate(5deg);
+      }
+
       .footer-p {
         color: #FEFAE1;
         text-align: center;

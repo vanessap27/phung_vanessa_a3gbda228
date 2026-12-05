@@ -53,6 +53,7 @@
         top: 0;
         background-color: #FEFAE1;
         padding: 8px;
+        z-index: 7;
       }
 
       nav ul {
@@ -127,7 +128,11 @@
 
       .food-photo {
         margin-top: -150px;
-
+        z-index: 1;
+      }
+  .food-photo:hover {
+        animation: shake 0.5s;
+        transform: scale(1.05) rotate(5deg);
       }
 
       .footer-p {

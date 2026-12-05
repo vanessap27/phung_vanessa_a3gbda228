@@ -46,6 +46,8 @@
         top: 0;
         background-color: #FEFAE1;
         padding: 8px;
+        z-index: 8;
+        width: 1440px;
       }
       nav li {
         display: inline-block;
@@ -70,7 +72,7 @@
       footer {
         background-color: #41232F;
         text-align: center;
-        width: 100%;
+        width: 1440px;
         margin: 0 auto;
         padding-top: 10px;
         padding-bottom: 10px;
@@ -96,7 +98,7 @@
       }
       .section {
         background-color: #C0D6ED;
-        width: 100%;
+        width: 1440px;
         margin: 0 auto;
         padding-top: 100px;
         padding-bottom: 100px;
@@ -117,14 +119,16 @@
 
       .button {
         text-decoration: none;
-        font-size: 24px;
+        font-size: 32px;
         color: #FEFAE1;
         background-color: #41232F;
-        padding: 10px 20px;
+        padding: 10px 30px;
         border-radius: 30px;
 
       }
-
+      .button:hover {
+        color: #
+      }
       .footer-p {
         color: #FEFAE1;
         text-align: center;
@@ -139,6 +143,14 @@
         width: 100%;
 
       }
+      .food-photo {
+        z-index: 1;
+      }
+        .food-photo:hover {
+        animation: shake 0.5s;
+        transform: scale(1.05) rotate(5deg);
+      }
+
     </style>
   </head>
   <body>
@@ -160,11 +172,11 @@
   <h2>Food Reviews</h2>
    <div class="container">
       <div class="grid-item">
-        <img src="sweet_card.png" alt="banh mi">
+        <img class="food-photo" src="sweet_card.png" alt="banh mi">
         <a class="button" href="sweet.html">sweet</a>
       </div>
       <div class="grid-item">
-        <img src="savory_card.png" alt="banh mi">
+        <img class="food-photo" src="savory_card.png" alt="banh mi">
         <a class="button" href="savory.html">savory</a>
       </div>
     </div>
