@@ -74,13 +74,6 @@
 
       }
 
-      img {
-        max-width: 1200px;
-        height: auto;
-        padding: 4px;
-
-      }
-
       h2 {
         font-family: "prata";
         font-size: 56px;
@@ -99,7 +92,7 @@
       .container {
         display: grid;
         grid-template-columns: 50% 50%;
-        gap: 2%;
+        gap: auto;
         max-width: 1200px;
         margin: 0 auto;
 
@@ -133,14 +126,21 @@
         color: #FEFAE1;
         text-align: center;
       }
-
+      .food-photo {
+        width: 100%
+      }
       .food-photo:hover {
         transform: scale(1.05) rotate(5deg);
       }
-      .divder {
+      .divider {
         width: 1400px;
         height: auto;
       }
+      .hero {
+        width: 1200px;
+        height: auto;
+      }
+    
     </style>
   </head>
   <body>
@@ -154,7 +154,7 @@
       </ul>
     </nav>
 
-    <img src="hero.png" alt="title Vanessa's Favorites 2026, background of open envelope with paper sticking out">
+    <img class="hero" src="hero.png" alt="title Vanessa's Favorites 2026, background of open envelope with paper sticking out">
     <img class="divider" src="divider.png" alt="section divder with 'vanessa's favourites' text">
     <div class="section">
       <h2>Food Reviews</h2>
